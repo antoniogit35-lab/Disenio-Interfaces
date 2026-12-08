@@ -1,32 +1,42 @@
-# Labelling
+# Labelling de Órbita
 
-| Tarea | Nombre del botón | Qué hace | Acción condicional |
-|---|---|---|---|
-| Crear una cuenta | Botón «Registrarse» | Abre el formulario de registro y crea la cuenta con email y contraseña. | Si el email ya existe o los datos no son válidos, muestra error y no crea la cuenta. Si es correcto, inicia sesión y lleva a «Mis tablones». |
-| Iniciar sesión | Botón «Iniciar sesión» | Valida credenciales y abre la sesión. | Si son correctas, redirige a «Mis tablones». Si no, muestra «Credenciales incorrectas». |
-| Ver mi perfil | Botón/icono «Mi perfil» | Muestra los datos de la cuenta y el plan actual. | Solo visible con sesión iniciada. |
-| Editar Perfil y ajustes | Botón «Editar perfil» | Permite modificar nombre, foto y ajustes. | Si hay cambios sin guardar al salir, pide confirmación. |
-| Cambiar idioma | Selector «Idioma» | Cambia el idioma de la interfaz. | Se aplica al instante y se guarda como preferencia. |
-| Cambiar modo oscuro o claro | Interruptor «Modo oscuro/claro» | Alterna el tema visual. | Si está en claro pasa a oscuro y viceversa; se recuerda en la siguiente sesión. |
-| Pagar para acceder al plan Premium | Botón «Hazte Premium» | Abre la pasarela de pago del plan Premium. | Si el pago es correcto, activa Premium. Si falla, muestra error y mantiene el plan actual. Se oculta si ya es Premium. |
-| Crear un nuevo tablón | Botón «+ Nuevo tablón» | Crea un tablón vacío con el nombre indicado. | Si el nombre está vacío, no lo crea. Si se alcanza el límite del plan, sugiere pasar a Premium. |
-| Editar un tablón | Botón «Editar tablón» | Cambia nombre, color o ajustes del tablón. | Solo si el usuario es propietario o tiene permiso de edición. |
-| Borrar un tablón | Botón «Eliminar tablón» | Elimina el tablón y sus Post-its. | Pide confirmación. Solo el propietario puede hacerlo. |
-| Ver mis tablones | Pestaña «Mis tablones» | Lista todos los tablones del usuario. | Si no hay ninguno, muestra mensaje vacío con botón «+ Nuevo tablón». |
-| Buscar entre mis tablones | Barra «Buscar» | Filtra tablones por nombre. | Si no hay coincidencias, muestra «Sin resultados». |
-| Añadir un Post-it a un tablero | Botón «+ Post-it» | Crea un Post-it en el tablero abierto. | Requiere permiso de edición en el tablero. |
-| Editar un Post-it | Botón «Editar» (lápiz) | Modifica el texto y color del Post-it. | Si el tablero es compartido y otro lo está editando, avisa del conflicto. |
-| Subir una imagen a un Post-it | Botón «Adjuntar imagen» | Sube y asocia una imagen al Post-it. | Si el formato o tamaño no es válido, muestra error. Puede tener límite de tamaño según el plan. |
-| Añadir recordatorios para un Post-it | Botón «Recordatorio» (campana) | Programa una notificación en la fecha y hora elegidas. | Si la fecha ya pasó, no permite guardarlo. Al llegar la hora, envía la notificación. |
-| Implementar planificación Scrum | Botón «Scrum» | Activa columnas (Por hacer, En curso, Hecho) y estados en el tablero/Post-it. | Al mover un Post-it de columna, actualiza su estado. |
-| Añadir/quitar amigos | Botón «Añadir amigo» / «Eliminar amigo» | Envía una solicitud o elimina la amistad. | Si ya es amigo, muestra «Eliminar»; si no, «Añadir». La solicitud debe ser aceptada. |
-| Añadir/quitar amigos a un tablero existente | Botón «Invitar» / «Quitar del tablero» | Da o retira acceso de un amigo al tablero. | Solo el propietario; el invitado debe ser amigo. |
-| Crear un tablero conjunto | Botón «Tablero conjunto» | Crea un tablero compartido con amigos elegidos. | Requiere al menos un amigo seleccionado. |
-| Crear un grupo de trabajo | Botón «Nuevo grupo» | Crea un grupo con nombre y miembros. | Si no hay nombre o miembros, no se crea. |
-| Chatear con amigos | Botón «Chat» | Abre la conversación con un amigo. | Si el amigo está desconectado, el mensaje se entrega al conectarse. |
-| Ponerse en contacto con soporte | Botón «Soporte» | Abre formulario de contacto con el equipo. | Al enviar, confirma el envío; si falta el asunto o mensaje, muestra error. |
-| Recuperar la contraseña | Enlace «¿Olvidaste tu contraseña?» | Envía un email con enlace para restablecerla. | Si el email no existe, muestra mensaje genérico. El enlace caduca. |
-| Ver el perfil de los amigos | Botón «Ver perfil» | Muestra el perfil público de un amigo. | Solo si son amigos o el perfil es público. |
-| Reportar a otro usuario | Botón «Reportar» | Envía un reporte con motivo a moderación. | Pide elegir motivo y confirmar; no se puede reportar dos veces seguidas. |
-| Cerrar Sesión | Botón «Cerrar sesión» | Termina la sesión y vuelve al login. | Si hay cambios sin guardar, avisa antes. |
-| Eliminar la cuenta | Botón «Eliminar cuenta» | Borra la cuenta y sus datos de forma permanente. | Pide contraseña y confirmación; tras borrar, cierra sesión. |
+| Tarea | Etiqueta del botón | Qué hace | Validaciones y casos especiales | Acción condicional (quién puede pulsarlo) | Alcance |
+|---|---|---|---|---|---|
+| Crear una cuenta | «Registrarse» | Abre el formulario de registro y crea la cuenta con nombre, correo y contraseña. | Si el correo ya existe o los datos no son válidos, muestra el error y no crea la cuenta. Si todo va bien, inicia sesión y lleva a «Mis tableros». | Solo visitantes (sin sesión) | TFG |
+| Iniciar sesión | «Iniciar sesión» | Comprueba las credenciales y abre la sesión. | Si son correctas, lleva a «Mis tableros». Si no, muestra «Credenciales incorrectas». | Solo visitantes (sin sesión) | TFG |
+| Cerrar sesión | «Cerrar sesión» | Termina la sesión y vuelve a la pantalla de inicio de sesión. | Si hay cambios sin guardar, avisa antes de salir. | Cualquier usuario con sesión | TFG |
+| Recuperar la contraseña | Enlace «¿Has olvidado tu contraseña?» | Envía un correo con un enlace para restablecerla. | Si el correo no existe, muestra un mensaje genérico para no revelar qué cuentas hay. El enlace caduca. | Solo visitantes (sin sesión) | TFG |
+| Ver mi perfil | Icono «Mi perfil» | Muestra los datos de la cuenta. | Solo muestra los datos de la propia cuenta. | Cualquier usuario con sesión | TFG |
+| Editar perfil (nombre y avatar) | «Editar perfil» | Permite cambiar el nombre y el avatar. | Si hay cambios sin guardar al salir, pide confirmación. | Cualquier usuario con sesión | TFG |
+| Cambiar idioma | Selector «Idioma» | Cambia el idioma de la interfaz. | Se aplica al instante y se recuerda como preferencia. | Cualquier usuario con sesión | Futuro |
+| Cambiar modo oscuro o claro | Interruptor «Modo oscuro» | Alterna entre el tema claro y el oscuro. | Se recuerda en la siguiente sesión. | Cualquier usuario con sesión | Futuro |
+| Eliminar la cuenta | «Eliminar cuenta» | Borra la cuenta y sus datos de forma permanente. | Pide la contraseña y una confirmación. Después cierra la sesión. | Cualquier usuario con sesión | Futuro |
+| Pagar para acceder al plan Premium | «Hazte Premium» | Abre la pasarela de pago del plan Premium. | Si el pago falla, muestra el error y mantiene el plan actual. | Solo usuarios sin plan Premium | Futuro |
+| Crear un tablero | «+ Nuevo tablero» | Crea un tablero con título y descripción. | Si el título está vacío, no lo crea. En el futuro, si se alcanza el límite del plan, sugerirá pasar a Premium. | Cualquier usuario con sesión | TFG |
+| Editar un tablero | «Editar tablero» | Cambia el título y la descripción del tablero. | Si otra persona lo está editando a la vez, avisa del conflicto. | Propietario o editor del tablero | TFG |
+| Borrar un tablero | «Eliminar tablero» | Elimina el tablero con sus columnas y tarjetas. | Pide confirmación antes de borrar. | Solo el propietario del tablero | TFG |
+| Ver mis tableros | Pestaña «Mis tableros» | Lista los tableros propios y los de mis equipos. | Si no hay ninguno, muestra un mensaje vacío con el botón «+ Nuevo tablero». | Cualquier usuario con sesión | TFG |
+| Buscar entre mis tableros | Barra «Buscar» | Filtra los tableros por nombre. | Si no hay coincidencias, muestra «Sin resultados». | Cualquier usuario con sesión | Futuro |
+| Gestionar columnas | «+ Columna» y menú de la columna (renombrar, mover, eliminar) | Crea, renombra, reordena y elimina columnas del tablero. | Al eliminar una columna con tarjetas, pide confirmación. | Propietario o editor del tablero | TFG |
+| Añadir una tarjeta a un tablero | «+ Tarjeta» | Crea una tarjeta en la columna elegida. | Si el título está vacío, no la crea. | Propietario o editor del tablero | TFG |
+| Editar una tarjeta | «Editar» (icono de lápiz) | Modifica el título y la descripción de la tarjeta. | Si el tablero es compartido y otra persona la está editando, avisa del conflicto. | Propietario o editor del tablero | TFG |
+| Mover una tarjeta entre columnas | Arrastrar y soltar (alternativa: «Mover a…») | Cambia la tarjeta de columna o de posición. | Resalta las columnas donde se puede soltar. Si falla el guardado, devuelve la tarjeta a su sitio y avisa. | Propietario o editor del tablero | TFG |
+| Eliminar una tarjeta | «Eliminar tarjeta» | Borra la tarjeta y sus comentarios. | Pide confirmación antes de borrar. | Propietario o editor del tablero | TFG |
+| Asignar o quitar a una persona de una tarjeta | «Asignar» (icono de persona) | Añade o quita responsables de la tarjeta. | Solo se puede asignar a miembros del tablero. La persona asignada recibe una notificación. | Propietario o editor del tablero | TFG |
+| Comentar una tarjeta | «Comentar» | Añade, edita y borra comentarios dentro de la tarjeta. | Un comentario vacío no se envía. Solo quien lo escribió puede editarlo o borrarlo. | Miembros del tablero con permiso de edición | TFG |
+| Subir una imagen a una tarjeta | «Adjuntar imagen» | Sube una imagen y la asocia a la tarjeta. | Si el formato o el tamaño no son válidos, muestra un error. Puede haber límite de tamaño según el plan. | Propietario o editor del tablero | Futuro |
+| Añadir recordatorios a una tarjeta | «Recordatorio» (icono de campana) | Programa un aviso en la fecha y hora elegidas. | Si la fecha ya ha pasado, no permite guardarlo. | Propietario o editor del tablero | Futuro |
+| Activar planificación Scrum | «Scrum» | Crea las columnas «Por hacer», «En curso» y «Hecho» y activa los estados. | Al mover una tarjeta de columna, actualiza su estado. | Propietario o editor del tablero | Futuro |
+| Crear un equipo | «+ Nuevo equipo» | Crea un equipo con un nombre. | Si no hay nombre, no se crea. | Cualquier usuario con sesión (quien lo crea queda como propietario del equipo) | TFG |
+| Ver, editar y eliminar equipos | Pestaña «Equipos» | Lista los equipos y permite editarlos o eliminarlos. | Pide confirmación al eliminar. | Ver: miembros del equipo. Editar y eliminar: solo el propietario del equipo | TFG |
+| Invitar a una persona a un equipo | «Invitar» | Envía una invitación por correo o nombre de usuario. | Si la persona ya es miembro o ya tiene una invitación pendiente, avisa y no la envía. | Solo el propietario del equipo | TFG |
+| Aceptar o rechazar una invitación | «Aceptar» / «Rechazar» | Responde a una invitación recibida. | Al aceptar, la persona pasa a ser miembro y ve los tableros del equipo. Al rechazar, la invitación desaparece. | Solo la persona invitada | TFG |
+| Asignar un tablero a un equipo | Selector «Equipo» en el tablero | Asocia el tablero a un equipo para que todos sus miembros lo vean. | Si el tablero ya tiene equipo, pide confirmar el cambio. | Solo el propietario del tablero, y debe pertenecer al equipo | TFG |
+| Ver notificaciones y marcarlas como leídas | Icono de campana «Notificaciones» | Muestra los avisos (invitaciones y asignaciones) y permite marcarlos como leídos. | Muestra un indicador con los avisos sin leer. Si no hay ninguno, muestra «No tienes notificaciones». | Cualquier usuario con sesión (solo sus propios avisos) | TFG |
+| Añadir o quitar amigos | «Añadir amigo» / «Eliminar amigo» | Envía una solicitud de amistad o elimina la amistad. | Si ya es amigo, muestra «Eliminar amigo». La solicitud debe ser aceptada. | Cualquier usuario con sesión | Futuro |
+| Añadir o quitar amigos de un tablero existente | «Invitar» / «Quitar del tablero» | Da o retira el acceso de un amigo al tablero. | El invitado debe ser amigo. | Solo el propietario del tablero | Futuro |
+| Crear un tablero compartido con amigos | «Tablero compartido» | Crea un tablero compartido con los amigos elegidos. | Requiere al menos un amigo seleccionado. | Cualquier usuario con sesión | Futuro |
+| Chatear con amigos | «Chat» | Abre la conversación con un amigo. | Si el amigo está desconectado, el mensaje se entrega cuando se conecte. | Solo entre amigos | Futuro |
+| Ver el perfil de los amigos | «Ver perfil» | Muestra el perfil público de un amigo. | Si el perfil es privado y no son amigos, no se muestra. | Amigos, o cualquier usuario si el perfil es público | Futuro |
+| Reportar a otro usuario | «Reportar» | Envía un reporte con el motivo a moderación. | Pide elegir un motivo y confirmar. No se puede reportar dos veces seguidas. | Cualquier usuario con sesión | Futuro |
+| Ponerse en contacto con soporte | «Soporte» | Abre un formulario de contacto con el equipo. | Si falta el asunto o el mensaje, muestra un error. Al enviar, confirma el envío. | Cualquier usuario | Futuro |
