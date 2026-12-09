@@ -4,11 +4,28 @@ Aquí dejo definidos los colores, la tipografía y los espaciados de Órbita. La
 
 ## 1. Identidad
 
-Órbita es un gestor de tareas colaborativo. El logo parte de la letra O, con un satélite girando a su alrededor, para transmitir que las tareas y las personas de un equipo giran en torno a un mismo punto. Es un símbolo sencillo que se entiende en blanco y negro y también en tamaño pequeño, como en la pestaña del navegador.
+Órbita es un gestor de tareas colaborativo. El logo juega con el propio nombre: la **Ó** de «Órbita» es un planeta con su anillo, y la tilde se ha convertido en una estrella fugaz. Transmite la idea de que las tareas y las personas de un equipo giran en torno a un mismo punto, y el movimiento de la estrella recuerda al de las tarjetas cuando pasan de una columna a otra. Además, ningún gestor de tareas de los que he analizado en el desk research usa un recurso parecido.
 
-- **Versión corta:** la O con el satélite, sin texto. Es la que uso de favicon y de icono.
-- **Versión completa:** la O con el satélite y la palabra «Órbita» al lado. Va en la cabecera de la aplicación y en la portada.
+<img src="img/logo-completo.png" alt="Logo completo de Órbita" width="360">
+
+<img src="img/logo-icono.png" alt="Icono de Órbita" width="96">
+
+Hay dos versiones, pensadas para tamaños distintos:
+
+| Versión | Contenido | Dónde se usa |
+|---|---|---|
+| Completa | La palabra «Órbita» con la Ó convertida en planeta y la tilde en estrella fugaz | Cabecera de la aplicación, portada de la memoria y repositorio |
+| Corta (icono) | El planeta con su anillo y la estrella, sobre fondo marino | Favicon, icono de la aplicación y espacios pequeños |
+
+**Colores del logo.** El planeta y la estrella van en ámbar, el anillo en azul claro y la palabra en marino. Sobre fondo oscuro, la palabra pasa a blanco o crema.
+
+**Reglas de uso:**
+
 - **Espacio libre:** alrededor del logo dejo, como mínimo, el ancho de la O sin ningún otro elemento.
+- **Tamaño mínimo:** la versión completa no baja de 120 px de ancho. Por debajo de eso uso el icono.
+- **Fondos:** el logo va sobre crema, blanco o marino. No lo pongo sobre fondos con mucho contraste de color ni sobre fotos.
+- **Sin deformar:** no se estira, no se gira ni se cambian los colores.
+- **Blanco y negro:** debe seguir entendiéndose en una sola tinta, así que existe una versión monocroma para impresión.
 
 ## 2. Paleta de colores
 
@@ -26,7 +43,7 @@ Uso tres colores de marca, más unos neutros y los colores de estado. El ámbar 
 | Error | Rojo | `#B42318` | Mensajes y campos con error |
 | Éxito | Verde | `#1E7B4F` | Confirmaciones |
 
-![Paleta de colores](img/paleta.png)
+<img src="img/paleta.png" alt="Paleta de colores" width="360">
 
 **Proporción.** La regla 60-30-10 propone repartir el color así: un 60 % dominante, un 30 % secundario y un 10 % de acento. En Órbita, casi toda la pantalla es fondo claro, el marino se queda para texto y cabeceras, y el ámbar lo reservo para lo que quiero que el usuario vea primero.
 
