@@ -62,7 +62,7 @@ angular.module("angular", [])
                 /*** PASO #4: OBSERVA ***/ 
                 
                 goal4: "Ve en redes sociales un anuncio de una aplicación que puede ser lo que le haga falta",
-                touch4: "boca a boca",
+                touch4: "Redes sociales",
                 feel4: "5",
                 con4: "Que la página que le han recomendado no sea demasiado cargante y le ayude a organizarse",
                 ima4: "cartoon-PCtyping.png",
@@ -81,7 +81,7 @@ angular.module("angular", [])
                 goal6: "Al fin consigue organizar todas sus tareas y consigue empezar a qutarse trabajo. ¡Hurra!",
                 touch6: "ordenador",
                 feel6: "5",
-                con6: "algunos amigos no confirmaron por lo que tuvo que seleccionar reserva con posibilidad de cancelación",
+                con6: "Aún le cuesta acostumbrarse a mover tarjetas pero todo es ahora más sencillo",
                 ima6: "cartoon-PChappy.png",
                 
 			},
@@ -106,7 +106,7 @@ angular.module("angular", [])
                 goal2: "Comprar una agenda para ir escribiendo lo que tiene que hacer cada día",
                 touch2: "Agenda",
                 feel2: "4",
-                con2: "Tiene que desplazarse a agencia, explica su intenciones, le llamaran porque no hay nada interesante",
+                con2: "Tiene que desplazarse a una papelería pero no hay ninguna cerca de casa por lo que tendrá que sacar el coche de la cochera",
                 ima2: "cartoon-phoningangry.png",
                 
                 /*** PASO #3: ACTUA ***/ 

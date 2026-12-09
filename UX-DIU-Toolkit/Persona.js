@@ -52,7 +52,7 @@ angular.module("angular", [])
 				Bio: "Estudió administración de empresas, tuvo una gran explosión de ofertas de trabajo y encontró su puesto actual. LLeva 3 años contratado en la empresa actual. Aqui ha hecho buenos amigos en el trabajo y normalmente ser reunen para jugar a juegos de mesa",
 				Tech: [
 					{ Name: "TIC/Internet", Value: 3 },
-					{ Name: "Movil", Value: 2 },
+					{ Name: "Movil", Value: 3 },
 					{ Name: "RRSS", Value: 1 },
 					{ Name: "Software", Value: 3 }
 					
